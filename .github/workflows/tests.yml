@@ -12,7 +12,7 @@ jobs:
     name: Lint & static analysis
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup package
         uses: ./.github/actions/setup-package
@@ -85,7 +85,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # Advisory blocking stays ON (Composer's default): a consumer with
       # default settings cannot install advisory-affected versions either, so
