@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/use-lock/server/compare/0.3.1...0.3.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependencies and require laravel/passkeys 0.3 ([#16](https://github.com/use-lock/server/issues/16)) ([24c7d6c](https://github.com/use-lock/server/commit/24c7d6c5227a1928091cd6d7a6f748b852cd9bd4))
+
 ## [0.3.1](https://github.com/use-lock/server/compare/0.3.0...0.3.1) (2026-11-03)
 
 
