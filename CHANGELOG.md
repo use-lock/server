@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0](https://github.com/use-lock/server/compare/0.3.2...0.4.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* ScopeParameterPolicy implementations must add options().
+
+### Features
+
+* scope grant filter and consent picker for scope templates ([#11](https://github.com/use-lock/server/issues/11)) ([d9218a5](https://github.com/use-lock/server/commit/d9218a5ef6f0e433024229977b0353138fec2da4))
+
 ## [0.3.2](https://github.com/use-lock/server/compare/0.3.1...0.3.2) (2026-12-11)
 
 
