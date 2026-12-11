@@ -326,7 +326,7 @@ it('reports a known scope the client is not assigned as invalid_scope on the red
 });
 
 it('does not resolve the consent view when authorization skips consent', function (): void {
-    app()->bind(ConsentView::class, fn () => throw new RuntimeException('Consent must not be resolved.'));
+    app()->bind(ConsentView::class, fn (): never => throw new RuntimeException('Consent must not be resolved.'));
     config()->set('oidc.clients.trusted', [(string) $this->client->getKey()]);
 
     expect(redirectParams(authorizeWith($this, [])))->toHaveKey('code');

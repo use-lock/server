@@ -34,7 +34,7 @@
         "illuminate/support": "^13.0",
         "illuminate/validation": "^13.0",
         "illuminate/view": "^13.0",
-        "laravel/passkeys": "^0.2.1",
+        "laravel/passkeys": "^0.3.0",
         "lattice-php/lattice": ">=0.77 <1.0",
         "lcobucci/clock": "^3.2",
         "lcobucci/jwt": "^5.0",
