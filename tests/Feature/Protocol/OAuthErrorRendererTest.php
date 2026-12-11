@@ -8,7 +8,7 @@ use Lock\Server\Shared\Protocol\OAuthServerException;
 
 it('renders expected OAuth failures without reporting them', function (): void {
     $log = Log::spy();
-    Route::get('/oauth-error-test', fn () => throw OAuthServerException::invalidGrant('The grant has expired.'));
+    Route::get('/oauth-error-test', fn (): never => throw OAuthServerException::invalidGrant('The grant has expired.'));
 
     $this->get('/oauth-error-test')
         ->assertBadRequest()

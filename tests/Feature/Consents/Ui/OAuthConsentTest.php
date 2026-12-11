@@ -98,3 +98,12 @@ it('offers no picker when the parameter policy lists no value', function (): voi
 
     expect(renderPage(new OAuthConsentPage(consentPrompt($client, [$template]))))->not->toContain(ConsentPrompt::parameterField(0));
 });
+
+it('offers approving as the one primary action and denying as a secondary one', function (): void {
+    $client = $this->createOidcClient('Test RP', ['https://rp.test/callback']);
+
+    $content = renderPage(new OAuthConsentPage(consentPrompt($client, [new Scope('openid', 'OpenID Connect')])));
+
+    expect(substr_count($content, '"variant":"secondary"'))->toBe(1)
+        ->and(strpos($content, '"variant":"secondary"'))->toBeGreaterThan((int) strpos($content, 'oauth-consent-deny'));
+});

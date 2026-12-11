@@ -33,7 +33,7 @@ runs:
       run: composer require "orchestra/testbench:${{ inputs.testbench }}" --no-update --no-interaction
 
     - name: Install dependencies
-      uses: ramsey/composer-install@v3
+      uses: ramsey/composer-install@v4
       with:
         dependency-versions: ${{ inputs.dependency-versions }}
         composer-options: --prefer-dist
